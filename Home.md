@@ -14,8 +14,8 @@ Midna is a CLI tool that automatically manages Python dependencies by analyzing 
 ## Contributing
 
 For development setup, code style, and contribution guidelines, see:
-- [CONTRIBUTING.md](../CONTRIBUTING.md) - Complete contribution guide
-- [SECURITY.md](../SECURITY.md) - Security policy
+- [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) - Complete contribution guide
+- [SECURITY.md](../blob/main/SECURITY.md) - Security policy
 
 ## Project Links
 
