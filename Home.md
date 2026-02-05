@@ -8,7 +8,7 @@ Midna is a CLI tool that automatically manages Python dependencies by analyzing 
 
 ## Contents
 
-- [Architecture](Architecture.md) - System architecture and design decisions
+- [Architecture](Architecture) - System architecture and design decisions
 - [Roadmap](Roadmap) - Project improvement plan and future direction
 
 ## Contributing
